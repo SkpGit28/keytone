@@ -1,4 +1,4 @@
-package rkr.simplekeyboard.inputmethod;
+package rkr.simplekeyboard.inputmethod.latin;
 
 import android.content.Context;
 import android.text.TextUtils;
